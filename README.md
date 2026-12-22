@@ -1,3 +1,3 @@
 # poe2-guia
 
-One-page build guide for an ice crossbow Mercenary in Path of Exile 2. Generated from a private data repo; edit there, not here.
+One-page build guides for Path of Exile 2: fire crossbow Mercenary (`/`), Infernalist Witch (`/bruja/`) and dark Lich (`/lich/`). Generated from a private data repo; edit there, not here.
